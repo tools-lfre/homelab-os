@@ -1,9 +1,11 @@
 # HomeLab OS
 
+> **备份镜像**：本仓库是 [`imetn/homelab-os`](https://github.com/imetn/homelab-os) 的完整独立备份（保留原作者署名与 MIT 许可证，并已把安装/文档中的仓库地址改为本镜像）。即使上游删库，本仓库仍可正常安装、构建和使用。上游讨论记录见 Issues。
+
 <a href="https://trendshift.io/repositories/431583" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/431583/daily?language=Go&amp;theme=dark" />
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/431583/daily?language=Go" alt="imetn/homelab-os | Trendshift" width="250" height="55" />
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/431583/daily?language=Go" alt="HomeLab OS (upstream imetn/homelab-os) | Trendshift" width="250" height="55" />
   </picture>
 </a>
 
@@ -72,7 +74,7 @@
 把下面这段复制给能在你电脑上运行命令的 AI 编程助手，比如 Claude Code 或 Codex：
 
 ```text
-帮我把 HomeLab OS 装到我的软路由上：https://github.com/imetn/homelab-os
+帮我把 HomeLab OS 装到我的软路由上：https://github.com/tools-lfre/homelab-os
 
 1. 下载项目，读完 README.md、docs/INSTALL.md、SECURITY.md 和 agent/SITE_CONFIG.md。
 2. 问我软路由的地址，用 SSH 登录。先只看不改：查清型号、CPU 架构、系统版本、网口、WAN 和 LAN、磁盘、Docker、代理和无线 AP。如果 AP 是小米路由器，先问我有没有解锁 SSH；没有就说明方法和风险，由我决定要不要做，不解锁就跳过 Wi-Fi 数据。

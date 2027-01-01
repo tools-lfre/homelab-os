@@ -1,9 +1,11 @@
 # HomeLab OS
 
+> **Backup mirror**: This repository is a complete standalone mirror of [`imetn/homelab-os`](https://github.com/imetn/homelab-os) (original authorship and MIT license preserved; install/doc repository links rewritten to this mirror). It remains fully usable even if the upstream repository is deleted. Archived upstream discussions are in Issues.
+
 <a href="https://trendshift.io/repositories/431583" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/431583/daily?language=Go&amp;theme=dark" />
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/431583/daily?language=Go" alt="imetn/homelab-os | Trendshift" width="250" height="55" />
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/431583/daily?language=Go" alt="HomeLab OS (upstream imetn/homelab-os) | Trendshift" width="250" height="55" />
   </picture>
 </a>
 
@@ -72,7 +74,7 @@ Pages of missing optional parts stay empty. The rest works as usual.
 Paste this into a coding agent that can run commands on your computer, such as Claude Code or Codex:
 
 ```text
-Install HomeLab OS on my router: https://github.com/imetn/homelab-os
+Install HomeLab OS on my router: https://github.com/tools-lfre/homelab-os
 
 1. Download the project and read README.en.md, docs/INSTALL.en.md, SECURITY.md and agent/SITE_CONFIG.md.
 2. Ask me for the router's address and connect over SSH. Look, but change nothing yet: find out the model, CPU architecture, system version, network ports, WAN and LAN, disks, Docker, proxy and wireless APs. If my AP is a Xiaomi router, ask whether SSH is unlocked. If not, explain how and what the risks are, and let me decide. If I'd rather not, skip Wi-Fi data.

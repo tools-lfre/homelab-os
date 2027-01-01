@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   deploy:
-    if: github.repository == 'imetn/homelab-os'
+    if: github.repository == 'tools-lfre/homelab-os' && vars.ENABLE_DEMO_DEPLOY == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

@@ -1,9 +1,11 @@
 # HomeLab OS
 
+> **Bản sao dự phòng**: Kho này là bản sao độc lập đầy đủ của [`imetn/homelab-os`](https://github.com/imetn/homelab-os) (giữ nguyên tác giả và giấy phép MIT; đã đổi liên kết kho trong tài liệu/cài đặt về bản sao này). Vẫn dùng được đầy đủ ngay cả khi kho gốc bị xóa. Các thảo luận gốc được lưu trong Issues.
+
 <a href="https://trendshift.io/repositories/431583" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/431583/daily?language=Go&amp;theme=dark" />
-    <img src="https://trendshift.io/api/badge/trendshift/repositories/431583/daily?language=Go" alt="imetn/homelab-os | Trendshift" width="250" height="55" />
+    <img src="https://trendshift.io/api/badge/trendshift/repositories/431583/daily?language=Go" alt="HomeLab OS (upstream imetn/homelab-os) | Trendshift" width="250" height="55" />
   </picture>
 </a>
 
@@ -72,7 +74,7 @@ Trang của phần tùy chọn chưa cài sẽ trống. Phần còn lại hoạt
 Dán đoạn này vào một coding agent có thể chạy lệnh trên máy tính của bạn, như Claude Code hoặc Codex:
 
 ```text
-Cài HomeLab OS lên router của tôi: https://github.com/imetn/homelab-os
+Cài HomeLab OS lên router của tôi: https://github.com/tools-lfre/homelab-os
 
 1. Tải dự án và đọc README.vi.md, docs/INSTALL.vi.md, SECURITY.md và agent/SITE_CONFIG.md.
 2. Hỏi tôi địa chỉ router và kết nối qua SSH. Chỉ xem, chưa thay đổi gì: tìm model, kiến trúc CPU, phiên bản hệ thống, cổng mạng, WAN và LAN, ổ đĩa, Docker, proxy và các AP không dây. Nếu AP của tôi là router Xiaomi, hỏi SSH đã mở khóa chưa. Nếu chưa, giải thích cách làm và rủi ro, để tôi quyết. Nếu tôi không muốn, bỏ qua dữ liệu Wi-Fi.

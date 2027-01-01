@@ -1,6 +1,6 @@
 import { isEn, isJa, isVi, t } from "./util.ts";
 
-const REPO = "https://github.com/imetn/homelab-os";
+const REPO = "https://github.com/tools-lfre/homelab-os";
 const CSS = `
 .hl-demo{position:fixed;z-index:40;left:50%;top:max(6px,env(safe-area-inset-top));transform:translateX(-50%);display:flex;align-items:center;gap:8px;height:28px;padding:0 12px;
 border:1px solid var(--u5-border);border-radius:9999px;background:var(--u5-surface);color:var(--u5-ink-2);font-size:12px;line-height:1;white-space:nowrap;box-shadow:0 2px 8px rgba(15,23,42,.08)}
